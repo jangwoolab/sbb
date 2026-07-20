@@ -1,4 +1,4 @@
-FROM openjdk:17
+FROM openjdk:17-jdk-slim
 ENV APP_HOME=/user/app/
 WORKDIR ${APP_HOME}
 COPY build/libs/*.jar sbb.jar
